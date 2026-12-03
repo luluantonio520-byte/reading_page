@@ -1066,7 +1066,7 @@
     "utcEndTime": "2026-11-28T08:00:00.000Z",
     "start": "2026-08-18T00:00:00.000Z",
     "end": "2026-11-28T00:00:00.000Z",
-    "ttl": 1796240581
+    "ttl": 1796339851
   },
   "longest_weekly_streak": {
     "duration": 112,
@@ -1075,7 +1075,7 @@
     "start": "2022-12-27T00:00:00.000Z",
     "end": "2025-02-10T00:00:00.000Z"
   },
-  "current_weekly_streak_state": "active",
+  "current_weekly_streak_state": "at_risk",
   "goal_info": {
     "goals": {
       "TITLES_READ_YEAR_2023": {
@@ -1781,7 +1781,7 @@
   "preferences": null,
   "urcGatingWeblabTreatment": "T1",
   "achievements_data": {
-    "daysLeftInCurrentChallenge": 29,
+    "daysLeftInCurrentChallenge": 28,
     "totalAvailableAchievements": 15,
     "totalEarnedAchievements": 8,
     "achievementsDisplayAttributes": [
